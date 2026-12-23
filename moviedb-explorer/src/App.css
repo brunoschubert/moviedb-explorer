@@ -4,20 +4,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #030014;
+  --color-primary: #f6f0ed;
 
-  --color-light-100: #cecefb;
-  --color-light-200: #a8b5db;
+  --color-light-100: #6629ff;
+  --color-light-200: #ba7eff;
 
   --color-gray-100: #9ca4ab;
+  --color-gray-200: #9ca4ab;
 
-  --color-dark-100: #0f0d23;
+  --color-dark-100: #eedddb;
 
   --font-roboto: Roboto, sans-serif;
 
   --breakpoint-xs: 480px;
 
   --background-image-hero-pattern: url("/hero-bg.png");
+
+  --color-white: #302f6b;
 }
 
 @layer base {
@@ -143,11 +146,11 @@
 }
 
 @utility text-gradient {
-  @apply bg-linear-to-r from-[#D6C7FF] to-[#AB8BFF] bg-clip-text text-transparent;
+  @apply bg-linear-to-r from-[#ba7eff] to-[#6629ff] bg-clip-text text-transparent;
 }
 
 @utility fancy-text {
-  -webkit-text-stroke: 5px rgba(206, 206, 251, 0.5);
+  -webkit-text-stroke: 5px rgba(127, 17, 224, 0.4);
   font-size: 190px;
   font-family: "Bebas Neue", sans-serif;
 }
